@@ -1,0 +1,261 @@
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+    background-color: #f5f5f5;
+    color: #1e1e1e; 
+}
+
+.site-header {
+    background: white;
+    color: black;
+    padding: 1.5rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    width: 500px;
+}
+.logo-footer{
+    width: 300px;
+}
+.header{
+    margin: 0 0 0.5rem;
+    font-size: 1.2rem;
+}
+
+.site-header .tagline {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.container {
+    margin: 2rem auto;
+    padding: 0 1rem;
+    max-width: 1000px;
+
+}
+.introduction{
+    background: #000000;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+.navigation{
+    padding: 20px;
+    margin-bottom: 15px;
+    background: #272727;
+}
+.navbar{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    color: rgb(145, 145, 145);
+}
+.navbar a{
+    text-decoration: none;
+    color: rgb(145, 145, 145);
+}
+
+.navbar a:hover{
+    color: white;
+}
+
+.navbar-footer {
+    display: flex;
+    flex-direction: column; 
+    gap: 10px;
+    align-items: flex-start; 
+}
+
+.navbar-footer a {
+    text-decoration: none;
+    color: rgb(145, 145, 145);
+}
+
+.navbar-footer a:hover {
+    color:#0067ac;
+}
+
+.card {
+    max-width: 960px;
+    background: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.card:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    transform: translateY(-5px);
+    transition: all 0.3s ease-in-out;
+}
+
+.card h2 {
+    margin-top: 0;
+    text-align: center;
+}
+.separator{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.logo-row img {
+    height: 70px;
+    filter: grayscale(100%);
+    opacity: 0.7;
+    transition: all 0.3s ease;
+}
+
+.logo-row.image img {
+    height: 350px;
+    width: auto;
+}
+
+.logo-row img:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.form-group-inline {
+    flex-direction: row;
+    align-items: center;
+}
+
+label {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+input[type="text"],
+input[type="email"],
+select {
+    padding: 0.5rem 0.6rem;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 0.95rem;
+    background-color: #f5f5f5;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+select:focus {
+    outline: none;
+    border-color: #4285f4;
+    box-shadow: 0 0 0 2px rgba(66, 133, 244, 0.15);
+}
+
+.btn-primary {
+    align-self: flex-start;
+    background: #0067ac;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 0.6rem 1.2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+.btn-primary:hover {
+    background: #004e82;
+}
+
+.message {
+    margin: 0;
+    font-size: 0.85rem;
+}
+
+.message.error {
+    color: #ea4335;
+}
+
+.message.success {
+    color: #0067ac;
+}
+
+.participants-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.participants-list li {
+    padding: 0.4rem 0;
+    border-bottom: 1px solid #eee;
+    font-size: 0.95rem;
+}
+
+.site-footer {
+    border-top: 2px solid #ccc;
+    padding-top: 20px;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.8rem;
+    color: #666;
+    background: white;
+}
+
+.contact-logo{
+    gap: 20px;
+}
+.contact-logo img{
+    height: 30px;
+}
+
+.counter-display {
+    text-align: center;
+    padding: 1.5rem 0 1rem;
+}
+
+.counter-number {
+    font-size: 72px;
+    font-weight: 700;
+    color: #0067ac;
+    line-height: 1;
+    transition: transform 0.2s ease;
+}
+
+.counter-number.bump {
+    transform: scale(1.15);
+}
+
+.counter-sublabel {
+    font-size: 0.9rem;
+    color: #888;
+    margin: 6px 0 0;
+}

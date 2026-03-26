@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GDGoC ITS - Event Registration</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="logo">
+            <a href="">
+                <img src="https://res.cloudinary.com/startup-grind/image/upload/dpr_2.0,fl_sanitize/v1/gcs/platform-data-goog/contentbuilder/GDG-Lockup-1Line-Black_vMWBFT9.svg" class="svg" alt="Google Developer Groups logo">
+            </a>
+            
+        </div>
+        <div class="header">
+            <p>GDG on Campus Institut Teknologi Sepuluh Nopember</p>
+        </div>
+    </header>
+        <section class="introduction">
+            <h1>GDGoC ITS - Web Foundations Workshop</h1>
+                <p class="tagline">
+                Learn HTML, CSS, and JavaScript by building a real mini project.
+            </p>
+        </section>
+        <section class="navigation">
+            <nav class="navbar">
+                <a href="#about">About</a>
+                |
+                <a href="#registration">Registration</a>
+                |
+                <a href="#contacts">Contacts</a>
+            </nav>
+        </section>
+    <main class="container">
+        <section class="card" id="about">
+            <h2>About the Event</h2>
+            <p>
+                In this session, we will learn web fundamentals and build a small
+                event registration page using HTML, CSS, and JavaScript.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Topics Covered</h2>
+            <div class="separator">
+                <div>
+                    <ul>
+                        <li><b>HTML:</b> basic structure and semantic elements</li>
+                        <li><b>CSS:</b> selectors, layout, and styling</li>
+                        <li><b>JavaScript:</b> DOM, events, functions, and arrays</li>
+                    </ul>
+                </div>
+                <div class="logo-row">
+                    <img src="https://e7.pngegg.com/pngimages/410/100/png-clipart-web-development-html-responsive-web-design-logo-javascript-html-angle-web-design-thumbnail.png" alt="html">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/CSS3_logo.svg/960px-CSS3_logo.svg.png" alt="css">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/3840px-Unofficial_JavaScript_logo_2.svg.png" alt="js">
+                </div>
+            </div>
+        </section>
+
+        <section class="card" id="registration">
+            <h2>Event Registration</h2>
+
+            <form id="registration-form" class="form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input id="name" name="name" type="text" placeholder="Enter your name" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="Enter your email" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="level">Experience Level</label>
+                    <select id="level" name="level">
+                        <option value="Beginner">Beginner</option>
+                        <option value="Intermediate">Intermediate</option>
+                        <option value="Advanced">Advanced</option>
+                    </select>
+                </div>
+
+                <div class="form-group form-group-inline">
+                    <label for="join-wa">
+                        <input id="join-wa" name="join-wa" type="checkbox" />
+                        Join WhatsApp group
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-primary">
+                    Register
+                </button>
+                <p id="error-message" class="message error"></p>
+                <p id="success-message" class="message success"></p>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Registered Participants</h2>
+            <div class="counter-display">
+                <div id="count" class="counter-number">0</div>
+                <p class="counter-sublabel">orang telah mendaftar</p>
+            </div>
+            <ul id="participants-list" class="participants-list"></ul>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contacts">
+        <div class="separator" style="margin-bottom: 50px;">
+            <div class="logo-footer">
+                <a href="">
+                    <img src="https://res.cloudinary.com/startup-grind/image/upload/dpr_2.0,fl_sanitize/v1/gcs/platform-data-goog/contentbuilder/GDG-Lockup-1Line-Black_vMWBFT9.svg" class="svg" alt="Google Developer Groups logo">
+                </a>
+            </div>
+            <div>
+                <a href="https://its.ac.id">
+                    <img style="width: 150px;" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7EZwJW13JsP_2uOAqZzqA7R_RlKXx5hiDjsTr-VzNQM_PnuA11ggbYWGcaVRCKeLXCz34I4kjRLukm-Z1kBkEcwAWbak7uc7g05zoUUXiWQqtWB0jg8T5bEo4pzBHooIweNAViAVi6sI/s1600/Logo+ITS.png" class="svg" alt="ITS logo">
+                </a>
+            </div>
+            <div>
+                <h2>Navigation</h2>
+                <nav class="navbar-footer">
+                    <a href="#about">About</a>
+                    <a href="#registration">Registration</a>
+                    <a href="#contacts">Contacts</a>
+                </nav>
+            </div>
+            <div>
+                <h2>Contacts</h2>
+                <div class="logo-row contact-logo">
+                    <a href="https://www.linkedin.com/company/gdgoc-its/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/LinkedIn_icon.svg/3840px-LinkedIn_icon.svg.png" alt="Linkedin">
+                    </a>
+                    <a href="https://www.instagram.com/gdgoc.its"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/3840px-Instagram_logo_2022.svg.png" alt="Instagram">
+                    </a>
+                    <a href="https://x.com/googledevgroups"><img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/x-social-media-black-icon.png" alt="X">
+                    </a>
+                    <a href="https://www.youtube.com/gdgs"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9gbojoMFItdw7IIKcU6Li11hWF6VJqOF1OA&s" alt="Youtube">
+                    </a>
+                    </div>
+            </div>
+            <div>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31660.923989096947!2d112.75876840626083!3d-7.284513884248137!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7fa1323221a93%3A0x306c3c99adedb258!2sSepuluh%20Nopember%20Institute%20of%20Technology!5e0!3m2!1sen!2sid!4v1773771419464!5m2!1sen!2sid" 
+                width="100%" height="130" style="border:0; border-radius:12px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+        <p>Built for GDGoC ITS Web Foundations.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
